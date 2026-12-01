@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lili - privacy policy</title>
+<style>
+  :root { --bg: #fbf8f3; --ink: #1d1a24; --muted: #5c566a; --line: #e4ddd2; --accent: #c2185b; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #14111c; --ink: #ece8f4; --muted: #a39cb3; --line: #2c2638; --accent: #ff7ab0; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 720px; padding: 32px 16px 64px; color: var(--ink); background: var(--bg);
+         font: 17px/1.6 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+  h1 { font-size: 30px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); }
+  h3 { font-size: 17px; margin: 22px 0 4px; color: var(--accent); }
+  p, li { margin: 0 0 10px; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  .meta { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<h1>Lili - privacy policy</h1>
+<p class="meta">Effective date: 1 December 2026 · <a href="#cs">Česky</a></p>
+
+<p>Lili is a private voice assistant app. It lets its developer talk, by text and by voice, with the assistant that runs on the developer's own server.</p>
+
+<h3>What the app processes, and where it goes</h3>
+<ul>
+  <li><strong>Your messages.</strong> The text of every message you type or say goes to the developer's own server through an encrypted WireGuard tunnel built into the app. The server keeps the conversation, so that the assistant can follow it, and has the replies written by the Claude language model of Anthropic.</li>
+  <li><strong>Your voice.</strong> Only while you tap the microphone - the app never listens on its own - the sound goes over an encrypted connection to Microsoft Azure Speech, which turns it into text. The app does not store recordings.</li>
+  <li><strong>The assistant's voice.</strong> The text of a reply goes over an encrypted connection to ElevenLabs, which reads it aloud. The app plays the sound and does not store it.</li>
+  <li><strong>Your account.</strong> You sign in to the developer's own server with a name and a password. The app keeps only a sign-in token, protected by the Android Keystore.</li>
+  <li><strong>The device key.</strong> A cryptographic key is created on the device for the tunnel. Its private part never leaves the device (it is protected by the Android Keystore); the server knows only the public part, which identifies the device.</li>
+</ul>
+<p>Microsoft, ElevenLabs and Anthropic process this data only to provide the service: speech to text, text to speech and the replies.</p>
+
+<h3>What the app does not do</h3>
+<p>No analytics, no advertising, no tracking by third parties, no selling of data. The app does not read your contacts, location, photos or files.</p>
+
+<h3>Permissions</h3>
+<p><strong>Microphone:</strong> only while you tap to talk. <strong>Notifications:</strong> to show that the assistant is ready, listening or speaking while the app works in the background; ending the conversation from the notification stops it.</p>
+
+<h3>Backups and deletion</h3>
+<p>The app opts out of Android cloud backup. The conversation lives on the developer's own server; ask the developer to delete it.</p>
+
+<h3>Contact</h3>
+<p>The developer's contact email shown on the app's Google Play page.</p>
+
+<h2 id="cs" lang="cs">Lili - zásady ochrany soukromí</h2>
+<div lang="cs">
+<p class="meta">Platné od 1. prosince 2026</p>
+<p>Lili je soukromá aplikace hlasové asistentky. Jejímu vývojáři umožňuje mluvit a psát si s asistentkou, která běží na jeho vlastním serveru.</p>
+
+<h3>Co aplikace zpracovává a kam to jde</h3>
+<ul>
+  <li><strong>Vaše zprávy.</strong> Text každé napsané nebo vyslovené zprávy jde na vlastní server vývojáře šifrovaným tunelem WireGuard přímo v aplikaci. Server rozhovor uchovává, aby na něj asistentka mohla navázat, a odpovědi mu píše jazykový model Claude společnosti Anthropic.</li>
+  <li><strong>Váš hlas.</strong> Jen když klepnete na mikrofon - sama aplikace nikdy neposlouchá - jde zvuk šifrovaným spojením do Microsoft Azure Speech, který z něj udělá text. Aplikace nahrávky neukládá.</li>
+  <li><strong>Hlas asistentky.</strong> Text odpovědi jde šifrovaným spojením do ElevenLabs, která ho přečte nahlas. Aplikace zvuk přehraje a neukládá ho.</li>
+  <li><strong>Váš účet.</strong> Na vlastní server vývojáře se přihlašujete jménem a heslem. Aplikace si uchovává jen přihlašovací token chráněný Android Keystore.</li>
+  <li><strong>Klíč zařízení.</strong> Pro tunel vzniká na zařízení kryptografický klíč. Jeho soukromá část zařízení nikdy neopustí (chrání ji Android Keystore); server zná jen veřejnou část, která zařízení identifikuje.</li>
+</ul>
+<p>Microsoft, ElevenLabs a Anthropic tato data zpracovávají jen proto, aby službu poskytli: řeč na text, text na řeč a odpovědi.</p>
+
+<h3>Co aplikace nedělá</h3>
+<p>Žádná analytika, reklama, sledování třetími stranami ani prodej dat. Aplikace nečte kontakty, polohu, fotky ani soubory.</p>
+
+<h3>Oprávnění</h3>
+<p><strong>Mikrofon:</strong> jen když klepnete a mluvíte. <strong>Oznámení:</strong> ukazují, že je asistentka připravená, poslouchá nebo mluví, když aplikace běží na pozadí; ukončení rozhovoru z oznámení ji zastaví.</p>
+
+<h3>Zálohy a smazání</h3>
+<p>Aplikace se z cloudové zálohy Androidu vyřazuje. Rozhovor je uložený na vlastním serveru vývojáře; o jeho smazání požádejte vývojáře.</p>
+
+<h3>Kontakt</h3>
+<p>E-mail vývojáře uvedený na stránce aplikace v Google Play.</p>
+</div>
+</body>
+</html>
