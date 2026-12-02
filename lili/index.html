@@ -21,7 +21,7 @@
 </head>
 <body>
 <h1>Lili - privacy policy</h1>
-<p class="meta">Effective date: 1 December 2026 · <a href="#delete">Deleting your data</a> · <a href="#cs">Česky</a></p>
+<p class="meta">Effective date: 2 December 2026 · <a href="#delete">Deleting your data</a> · <a href="#cs">Česky</a></p>
 
 <p>Lili is a private voice assistant app. It lets its developer talk, by text and by voice, with the assistant that runs on the developer's own server.</p>
 
@@ -32,6 +32,7 @@
   <li><strong>The assistant's voice.</strong> The text of a reply goes over an encrypted connection to ElevenLabs, which reads it aloud. The app plays the sound and does not store it.</li>
   <li><strong>Your account.</strong> You sign in to the developer's own server with a name and a password. The app keeps only a sign-in token, protected by the Android Keystore.</li>
   <li><strong>The device key.</strong> A cryptographic key is created on the device for the tunnel. Its private part never leaves the device (it is protected by the Android Keystore); the server knows only the public part, which identifies the device.</li>
+  <li><strong>The technical log.</strong> From version 0.1.8 the app keeps a technical log on the device - its version, the device model and Android version, the times and states of the connection and of the voice, why the app last ended and the types of errors - and sends it through the same encrypted tunnel to the developer's own server, which keeps it for 14 days to find and fix faults. It never holds your messages, your voice, the assistant's replies, passwords or tokens. <em>Sdílet log jako soubor</em> (share the log as a file) in the settings hands it only to an app you choose.</li>
 </ul>
 <p>Microsoft, ElevenLabs and Anthropic process this data only to provide the service: speech to text, text to speech and the replies.</p>
 
@@ -47,8 +48,8 @@
 <h3 id="delete">Deleting your Lili account and data</h3>
 <ol>
   <li>Write to the developer's contact email shown on Lili's Google Play page that you want your Lili account and data deleted, and give the name you sign in with.</li>
-  <li>The developer then deletes, on the developer's own server, your account, its sign-in tokens, your conversations with the assistant and the public key of your device, within 30 days, and confirms it to you by email.</li>
-  <li>Uninstalling the app deletes the device key and the sign-in token from your phone. The app keeps no recordings.</li>
+  <li>The developer then deletes, on the developer's own server, your account, its sign-in tokens, your conversations with the assistant, the public key of your device and its technical log, within 30 days, and confirms it to you by email. The technical log also goes by itself after 14 days.</li>
+  <li>Uninstalling the app deletes the device key, the sign-in token and the technical log from your phone. The app keeps no recordings.</li>
 </ol>
 
 <h3>Contact</h3>
@@ -56,7 +57,7 @@
 
 <h2 id="cs" lang="cs">Lili - zásady ochrany soukromí</h2>
 <div lang="cs">
-<p class="meta">Platné od 1. prosince 2026</p>
+<p class="meta">Platné od 2. prosince 2026</p>
 <p>Lili je soukromá aplikace hlasové asistentky. Jejímu vývojáři umožňuje mluvit a psát si s asistentkou, která běží na jeho vlastním serveru.</p>
 
 <h3>Co aplikace zpracovává a kam to jde</h3>
@@ -66,6 +67,7 @@
   <li><strong>Hlas asistentky.</strong> Text odpovědi jde šifrovaným spojením do ElevenLabs, která ho přečte nahlas. Aplikace zvuk přehraje a neukládá ho.</li>
   <li><strong>Váš účet.</strong> Na vlastní server vývojáře se přihlašujete jménem a heslem. Aplikace si uchovává jen přihlašovací token chráněný Android Keystore.</li>
   <li><strong>Klíč zařízení.</strong> Pro tunel vzniká na zařízení kryptografický klíč. Jeho soukromá část zařízení nikdy neopustí (chrání ji Android Keystore); server zná jen veřejnou část, která zařízení identifikuje.</li>
+  <li><strong>Technický záznam.</strong> Od verze 0.1.8 si aplikace vede v zařízení technický záznam - svou verzi, model zařízení a verzi Androidu, časy a stavy spojení a hlasu, proč naposledy skončila a typy chyb - a posílá ho stejným šifrovaným tunelem na vlastní server vývojáře, který ho 14 dní uchovává, aby šlo najít a opravit chyby. Nikdy v něm nejsou vaše zprávy, váš hlas, odpovědi asistentky, hesla ani tokeny. <em>Sdílet log jako soubor</em> v nastavení ho předá jen aplikaci, kterou si vyberete.</li>
 </ul>
 <p>Microsoft, ElevenLabs a Anthropic tato data zpracovávají jen proto, aby službu poskytli: řeč na text, text na řeč a odpovědi.</p>
 
@@ -81,8 +83,8 @@
 <h3 id="smazani">Smazání účtu a dat v Lili</h3>
 <ol>
   <li>Napište na kontaktní e-mail vývojáře uvedený na stránce Lili v Google Play, že chcete smazat svůj účet a data v Lili, a uveďte jméno, kterým se přihlašujete.</li>
-  <li>Vývojář pak na svém serveru do 30 dnů smaže váš účet, jeho přihlašovací tokeny, vaše rozhovory s asistentkou a veřejný klíč vašeho zařízení a potvrdí vám to e-mailem.</li>
-  <li>Odinstalováním aplikace se z telefonu smaže klíč zařízení i přihlašovací token. Nahrávky aplikace neuchovává.</li>
+  <li>Vývojář pak na svém serveru do 30 dnů smaže váš účet, jeho přihlašovací tokeny, vaše rozhovory s asistentkou, veřejný klíč vašeho zařízení a jeho technický záznam a potvrdí vám to e-mailem. Technický záznam navíc sám zmizí po 14 dnech.</li>
+  <li>Odinstalováním aplikace se z telefonu smaže klíč zařízení, přihlašovací token i technický záznam. Nahrávky aplikace neuchovává.</li>
 </ol>
 
 <h3>Kontakt</h3>
